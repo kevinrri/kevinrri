@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+Im a coder interested in creating games and platforms, in my free time I create games systems or create plugins for others coders.
+user: Unlockdeaht
+
 <!--
 **kevinrri/kevinrri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
